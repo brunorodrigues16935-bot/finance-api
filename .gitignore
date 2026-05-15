@@ -1,6 +1,7 @@
-node_modules
+node_modules/
 .env
-dev.db
-.expo
-dist
-build
+.expo/
+dist/
+build/
+*.db
+*.log
